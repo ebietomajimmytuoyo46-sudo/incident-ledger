@@ -1,0 +1,25 @@
+# An invented incident.
+title: Checkout returned errors after a release
+service: checkout
+severity: 2
+started: 2026-01-19T14:12:00Z
+detected: 2026-01-19T14:31:00Z
+mitigated: 2026-01-19T14:44:00Z
+resolved: 2026-01-19T16:05:00Z
+impact: About one in five checkout requests failed. Customers saw an error page and could retry.
+cause: change
+explanation: >
+  The release loaded the full price list into memory at start. Pods passed their readiness check,
+  then went over their memory limit under real traffic. The staging data set was too small to show it.
+went_well:
+  - The rollback took four minutes and followed the runbook.
+actions:
+  - description: Alert when a pod restarts three times in ten minutes
+    purpose: detect
+    owner: priya
+    due: 2026-01-30
+    done: 2026-01-28
+  - description: Run the load test with a production-sized price list
+    purpose: prevent
+    owner: marco
+    due: 2026-02-13

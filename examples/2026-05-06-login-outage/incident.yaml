@@ -1,0 +1,18 @@
+# An invented incident.
+title: Nobody could sign in
+service: identity
+severity: 1
+started: 2026-05-06T22:50:00Z
+detected: 2026-05-06T22:54:00Z
+mitigated: 2026-05-07T00:20:00Z
+resolved: 2026-05-07T01:00:00Z
+impact: All customers were locked out for 90 minutes.
+cause: configuration
+explanation: >
+  A certificate expired. Its renewal job had been failing for three weeks, and nothing watched it.
+actions:
+  - description: Alert when any certificate has fewer than 21 days left
+    purpose: detect
+    owner: sam
+    due: 2026-05-15
+    done: 2026-05-14

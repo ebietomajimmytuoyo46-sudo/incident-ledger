@@ -1,0 +1,4 @@
+time,who,note
+2026-01-19T14:31:00Z,priya,Paged by the 5xx alarm. Looking at it.
+2026-01-19T14:38:00Z,priya,"Restarts began right after v2.14.0, rolling back"
+2026-01-19T14:44:00Z,priya,Error rate is back to normal

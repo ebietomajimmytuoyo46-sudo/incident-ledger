@@ -1,0 +1,13 @@
+# An invented incident, with an unfinished review.
+title: Search was slow
+service: search
+severity: 2
+started: 2026-02-11T09:00:00Z
+detected: 2026-02-11T09:50:00Z
+mitigated: 2026-02-11T11:10:00Z
+resolved: 2026-02-11T11:30:00Z
+cause: capacity
+explanation: Engineer error while changing the index settings.
+actions:
+  - description: Write a runbook for restarting search
+    purpose: recover
